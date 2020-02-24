@@ -69,10 +69,10 @@
 
 ## Prácticas
 
-* Práctica 1 - Entrega: 9 de octubre 20201  [pdf](https://github.com/capedrazab/os-202012/blob/master/practica1.pdf)
+* Práctica 1 - Entrega:  [pdf](https://github.com/capedrazab/os-202012/blob/master/practica1.pdf)
     * [nombres de mascotas](https://github.com/capedrazab/os-202012/blob/master/nombresMascotas.txt)
 
-* Práctica 2 - Entrega: 20 de noviembre 20201  [pdf](https://github.com/capedrazab/os-202012/blob/master/practica2.pdf)
+* Práctica 2 - Entrega:  [pdf](https://github.com/capedrazab/os-202012/blob/master/practica2.pdf)
 
 
 ## Material adcicional
@@ -80,9 +80,3 @@
 * Notebook de Juan Pulido, et al. [gitHub](https://github.com/jjpulidos/Operating-Systems-UNAL-202011)
 
 * [Curso de comandos en Linux](https://www.codecademy.com/learn/learn-the-command-line)
-
-
-
-
-
-

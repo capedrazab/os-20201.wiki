@@ -17,32 +17,32 @@
  
 ### Procesos
 *  Procesos. Descripción y control
-    * [fork-test](https://github.com/capedrazab/os-202012/blob/master/fork_test.c)
+    * [fork-test](https://github.com/capedrazab/os-20201/blob/master/fork_test.c)
 
 *  Comunicación de procesos
     * Archivos
-    * Tuberías - procesos emparentados [src](https://github.com/capedrazab/os-202012/blob/master/pipes_parented.c)
+    * Tuberías - procesos emparentados [src](https://github.com/capedrazab/os-20201/blob/master/pipes_parented.c)
     * Memoria Compartida 
-        * Procesos emparentados [src](https://github.com/capedrazab/os-202012/blob/master/sharedMem.c)
-        * Procesos no Emparentados RD [src](https://github.com/capedrazab/os-202012/blob/master/sharedMem_nonParented_reader.c)
-        * Procesos no emparentados WR [src](https://github.com/capedrazab/os-202012/blob/master/sharedMem_nonParented_writer.c)
+        * Procesos emparentados [src](https://github.com/capedrazab/os-20201/blob/master/sharedMem.c)
+        * Procesos no Emparentados RD [src](https://github.com/capedrazab/os-20201/blob/master/sharedMem_nonParented_reader.c)
+        * Procesos no emparentados WR [src](https://github.com/capedrazab/os-20201/blob/master/sharedMem_nonParented_writer.c)
     * Paso de mensajes
 
-*  Hilos - [pdf](https://github.com/capedrazab/os-202012/blob/master/hilos.pdf)
+*  Hilos - [pdf](https://github.com/capedrazab/os-20201/blob/master/hilos.pdf)
 
 *  Sincronización entre procesos. Transacciones atómicas
-    * Taller de concurrencia - semáforos [pdf](https://github.com/capedrazab/os-202012/blob/master/taller-concurrencia.pdf)
-    * Taller de mutex [pdf](https://github.com/capedrazab/os-202012/blob/master/guia_mutex.pdf)
-    * Taller de mutex condicional - semáforos [pdf](https://github.com/capedrazab/os-202012/blob/master/guia_mutex_cond.pdf)
+    * Taller de concurrencia - semáforos [pdf](https://github.com/capedrazab/os-20201/blob/master/taller-concurrencia.pdf)
+    * Taller de mutex [pdf](https://github.com/capedrazab/os-20201/blob/master/guia_mutex.pdf)
+    * Taller de mutex condicional - semáforos [pdf](https://github.com/capedrazab/os-20201/blob/master/guia_mutex_cond.pdf)
 
 *  Scheduling
-    * Scheduling [pdf](https://github.com/capedrazab/os-202012/blob/master/scheduling.pdf)
+    * Scheduling [pdf](https://github.com/capedrazab/os-20201/blob/master/scheduling.pdf)
 
 ### Memoria
 *  Asignación dinámica de memoria
 *  Memoria principal
 *  Memoria virtual. Memoria de usuario. Memoria de kernel
-    * Memoria [pdf](https://github.com/capedrazab/os-202012/blob/master/tema3_memoria.pdf)
+    * Memoria [pdf](https://github.com/capedrazab/os-20201/blob/master/tema3_memoria.pdf)
 
 
 ### Almacenamiento masivo
@@ -69,10 +69,10 @@
 
 ## Prácticas
 
-* Práctica 1 - Entrega:  [pdf](https://github.com/capedrazab/os-202012/blob/master/practica1.pdf)
-    * [nombres de mascotas](https://github.com/capedrazab/os-202012/blob/master/nombresMascotas.txt)
+* Práctica 1 - Entrega:  [pdf](https://github.com/capedrazab/os-20201/blob/master/practica1.pdf)
+    * [nombres de mascotas](https://github.com/capedrazab/os-20201/blob/master/nombresMascotas.txt)
 
-* Práctica 2 - Entrega:  [pdf](https://github.com/capedrazab/os-202012/blob/master/practica2.pdf)
+* Práctica 2 - Entrega:  [pdf](https://github.com/capedrazab/os-20201/blob/master/practica2.pdf)
 
 
 ## Material adcicional

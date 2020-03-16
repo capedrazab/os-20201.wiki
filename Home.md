@@ -8,6 +8,9 @@
 
 ### Introducción
 *  Revisión de Arquitectura de Computadores
+[Clase 16-03-2020](https://drive.google.com/file/d/1kYLthVCb3koFZ8pM3liO3bRAcYoDadxY/view?usp=sharing)
+[tablero](https://github.com/capedrazab/os-20201/blob/master/SO_16032020.pdf)
+
 *  Sistemas operativos. Introducción
 *  Sistemas operativos. Objetivos, funciones, evolución
 *  Estructura de los sistemas operativos

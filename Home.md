@@ -19,7 +19,7 @@
 
  
 ### Procesos
-*  Procesos. Descripción y control [clase 18-03-2020](https://drive.google.com/file/d/1qjGPQSVQZccAXTv4EEuGL1u_9OESZCdO/view?usp=sharing) [tablero](https://github.com/capedrazab/os-20201/blob/master/OS_18032020.pdf)
+*  Procesos. Descripción y control [clase 18-03-2020](https://drive.google.com/file/d/1qjGPQSVQZccAXTv4EEuGL1u_9OESZCdO/view?usp=sharing) -- [tablero](https://github.com/capedrazab/os-20201/blob/master/OS_18032020.pdf)
     * [fork-test](https://github.com/capedrazab/os-20201/blob/master/fork_test.c)
 
 *  Comunicación de procesos

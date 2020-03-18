@@ -19,7 +19,7 @@
 
  
 ### Procesos
-*  Procesos. Descripción y control [clase 18-03-2020](https://drive.google.com/file/d/1qjGPQSVQZccAXTv4EEuGL1u_9OESZCdO/view?usp=sharing)
+*  Procesos. Descripción y control [clase 18-03-2020](https://drive.google.com/file/d/1qjGPQSVQZccAXTv4EEuGL1u_9OESZCdO/view?usp=sharing) [tablero](https://github.com/capedrazab/os-20201/blob/master/OS_18032020.pdf)
     * [fork-test](https://github.com/capedrazab/os-20201/blob/master/fork_test.c)
 
 *  Comunicación de procesos
@@ -80,6 +80,7 @@
 
 ## Material adcicional
 
-* Notebook de Juan Pulido, et al. [gitHub](https://github.com/jjpulidos/Operating-Systems-UNAL-202011)
+* Instrucciones para instalar kernel de c para jupyter [text](https://github.com/capedrazab/pc-20201/blob/master/jupyter_ckernel_docker_install) (previamente instalar jupyter)
+* Notebook de paralelización con hilos POSIX - pi [ipynb](https://github.com/capedrazab/pc-20201/blob/master/threads_posix.ipynb) 
 
 * [Curso de comandos en Linux](https://www.codecademy.com/learn/learn-the-command-line)

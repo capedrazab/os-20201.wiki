@@ -86,6 +86,6 @@
 ## Material adcicional
 
 * Instrucciones para instalar kernel de c para jupyter [text](https://github.com/capedrazab/pc-20201/blob/master/jupyter_ckernel_docker_install) (previamente instalar jupyter)
-* Notebook de paralelización con hilos POSIX - pi [ipynb](https://github.com/capedrazab/pc-20201/blob/master/threads_posix.ipynb) 
+* Notebook repaso C - pi [ipynb](https://github.com/capedrazab/os-20201/blob/master/c%20review.ipynb) 
 
 * [Curso de comandos en Linux](https://www.codecademy.com/learn/learn-the-command-line)

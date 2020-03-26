@@ -8,23 +8,18 @@
 
 ### Introducción
 *  Revisión de Arquitectura de Computadores
-[Clase 16-03-2020](https://drive.google.com/file/d/1kYLthVCb3koFZ8pM3liO3bRAcYoDadxY/view?usp=sharing) --
-[tablero](https://github.com/capedrazab/os-20201/blob/master/SO_16032020.pdf)
-
 *  Sistemas operativos. Introducción
 *  Sistemas operativos. Objetivos, funciones, evolución
 *  Estructura de los sistemas operativos
 *  Servicios de los sistemas operativos
 *  Llamadas de sistema.
 
- 
+Clase 16-03-2020 [video](https://drive.google.com/file/d/1kYLthVCb3koFZ8pM3liO3bRAcYoDadxY/view?usp=sharing) --
+[pdf](https://github.com/capedrazab/os-20201/blob/master/SO_16032020.pdf)
+
+
 ### Procesos
 *  Procesos. Descripción y control 
-
-    [clase 18-03-2020](https://drive.google.com/file/d/1qjGPQSVQZccAXTv4EEuGL1u_9OESZCdO/view?usp=sharing) -- [tablero](https://github.com/capedrazab/os-20201/blob/master/OS_18032020.pdf)
-
-    [clase 25-03-2020](https://drive.google.com/file/d/1UAZfU6kJSrznVdBTc6ZHg3SNz7K768o_/view?usp=sharing)-- [tablero](https://github.com/capedrazab/os-20201/blob/master/OS_25032020.pdf)
-
     * [fork-test](https://github.com/capedrazab/os-20201/blob/master/fork_test.c)
 
 *  Comunicación de procesos
@@ -45,6 +40,11 @@
 
 *  Scheduling
     * Scheduling [pdf](https://github.com/capedrazab/os-20201/blob/master/scheduling.pdf)
+
+clase 18-03-2020 [video](https://drive.google.com/file/d/1qjGPQSVQZccAXTv4EEuGL1u_9OESZCdO/view?usp=sharing) -- [pdf](https://github.com/capedrazab/os-20201/blob/master/OS_18032020.pdf)
+
+clase 25-03-2020 [video](https://drive.google.com/file/d/1UAZfU6kJSrznVdBTc6ZHg3SNz7K768o_/view?usp=sharing)-- [pdf](https://github.com/capedrazab/os-20201/blob/master/OS_25032020.pdf)
+
 
 ### Memoria
 *  Asignación dinámica de memoria

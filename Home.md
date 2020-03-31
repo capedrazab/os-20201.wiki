@@ -45,6 +45,9 @@ clase 18-03-2020 [video](https://drive.google.com/file/d/1qjGPQSVQZccAXTv4EEuGL1
 
 clase 25-03-2020 [video](https://drive.google.com/file/d/1UAZfU6kJSrznVdBTc6ZHg3SNz7K768o_/view?usp=sharing)-- [pdf](https://github.com/capedrazab/os-20201/blob/master/OS_25032020.pdf)
 
+clase 30-03-2020 [video](https://github.com/capedrazab/pc-20201/blob/master/PC_31032020.pdf)
+
+clase 25-03-2020 [video](https://drive.google.com/file/d/1UAZfU6kJSrznVdBTc6ZHg3SNz7K768o_/view?usp=sharing)-- 
 
 ### Memoria
 *  Asignación dinámica de memoria

@@ -49,6 +49,10 @@ clase 30-03-2020 [video](https://github.com/capedrazab/pc-20201/blob/master/PC_3
 
 clase 25-03-2020 [video](https://drive.google.com/file/d/1UAZfU6kJSrznVdBTc6ZHg3SNz7K768o_/view?usp=sharing)-- 
 
+clase 13-04-2020 pipes [video1](https://drive.google.com/file/d/1fp8UFp5EZ7wnt9P1XrS_AZSef4bQDMdK/view?usp=sharing)
+
+clase 13-04-2020 pipes [video2](https://drive.google.com/open?id=1FdGTCFWpMWGbD853ZKgmSENLjEdPiSIk)
+
 ### Memoria
 *  Asignación dinámica de memoria
 *  Memoria principal

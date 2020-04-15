@@ -78,8 +78,8 @@ clase 13-04-2020 pipes [video2](https://drive.google.com/open?id=1FdGTCFWpMWGbD8
  * Linux Device Drivers [LDD](https://lwn.net/Kernel/LDD3/)
  
 ## Evaluación
-* Examen teórico: 35%
-* Segundo examen teórico 35
+* Primer parcial: 35%. (exposición: 10%   Taller práctico: 10%   Cuestionario: 15%)
+* Segundo parcial
 * Prácticas 30%
 
 ## Prácticas

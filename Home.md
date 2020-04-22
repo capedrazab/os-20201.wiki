@@ -51,8 +51,9 @@ clase 25-03-2020 [video](https://drive.google.com/file/d/1UAZfU6kJSrznVdBTc6ZHg3
 
 clase 13-04-2020 pipes [video1](https://drive.google.com/file/d/1fp8UFp5EZ7wnt9P1XrS_AZSef4bQDMdK/view?usp=sharing)
 
-clase 13-04-2020 pipes [video2](https://drive.google.com/open?id=1FdGTCFWpMWGbD853ZKgmSENLjEdPiSIk)
-
+clase 13-04-2020 pipes [video2](https://drive.google.com/open?id=1FdGTCFWpMWGbD853ZKgmSENLjEdPiSIk) - 
+sockets client [src](https://github.com/capedrazab/os-20201/blob/master/cliente.c)
+server [src](https://github.com/capedrazab/os-20201/blob/master/servidor.c)
 ### Memoria
 *  Asignación dinámica de memoria
 *  Memoria principal

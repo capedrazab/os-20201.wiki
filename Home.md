@@ -58,11 +58,16 @@ clase 20-04-2020 paso de mensajes [video](https://drive.google.com/file/d/1WGgRo
 clase 22-04-2020 paso de mensajes [video](https://drive.google.com/file/d/12WYm-3z3hOBkLMRKApBYyYm8iaxRVJ_d/view?usp=sharing)
 sockets client [src](https://github.com/capedrazab/os-20201/blob/master/cliente.c)
 server [src](https://github.com/capedrazab/os-20201/blob/master/servidor.c)
+
+clase 27-04-2020 Memoria compartida [video](https://drive.google.com/file/d/1SPxKRedFz4FfS0xQbhQlJ122dZBuIMXC/view?usp=sharing)
+
+
 ### Memoria
 *  Asignación dinámica de memoria
 *  Memoria principal
 *  Memoria virtual. Memoria de usuario. Memoria de kernel
     * Memoria [pdf](https://github.com/capedrazab/os-20201/blob/master/tema3_memoria.pdf)
+
 
 
 ### Almacenamiento masivo

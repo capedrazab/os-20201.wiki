@@ -88,7 +88,8 @@ clase 27-04-2020 Memoria compartida [video](https://drive.google.com/file/d/1SPx
  * Linux Device Drivers [LDD](https://lwn.net/Kernel/LDD3/)
  
 ## Evaluación
-* Primer parcial: 35%. (exposición: 10%   Taller práctico: 10%   Cuestionario: 15%)
+* Primer parcial: 35%. (exposición: 10%   Taller práctico: 10%   Cuestionario: 15%) 
+[pdf](https://github.com/capedrazab/os-20201/blob/master/parcial1.pdf)
 * Segundo parcial
 * Prácticas 30%
 

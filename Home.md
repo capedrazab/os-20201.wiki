@@ -61,6 +61,8 @@ server [src](https://github.com/capedrazab/os-20201/blob/master/servidor.c)
 
 clase 27-04-2020 Memoria compartida [video](https://drive.google.com/file/d/1SPxKRedFz4FfS0xQbhQlJ122dZBuIMXC/view?usp=sharing)
 
+Clase 04-05-2020 Exposiciones 1 [video](https://drive.google.com/file/d/1oDlr4CZ0tv94Ha7DYfPwPce-or3PauYF/view?usp=sharing)
+
 
 ### Memoria
 *  Asignación dinámica de memoria

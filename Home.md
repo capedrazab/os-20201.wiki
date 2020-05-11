@@ -63,6 +63,7 @@ clase 27-04-2020 Memoria compartida [video](https://drive.google.com/file/d/1SPx
 
 Clase 04-05-2020 Exposiciones 1 [video](https://drive.google.com/file/d/1oDlr4CZ0tv94Ha7DYfPwPce-or3PauYF/view?usp=sharing)
 
+Clase 04-05-2020 Exposiciones 2 [video](https://drive.google.com/file/d/1r1Rmc00Rldx9if_j9SeXw3V0jlNC5Mm2/view?usp=sharing)
 
 ### Memoria
 *  Asignación dinámica de memoria

@@ -65,6 +65,8 @@ Clase 04-05-2020 Exposiciones 1 [video](https://drive.google.com/file/d/1oDlr4CZ
 
 Clase 06-05-2020 Exposiciones 2 [video](https://drive.google.com/file/d/1r1Rmc00Rldx9if_j9SeXw3V0jlNC5Mm2/view?usp=sharing)
 
+Mutex [taller](https://github.com/capedrazab/os-20201/blob/master/guia_mutex.pdf)
+Mutex condicional [taller](https://github.com/capedrazab/os-20201/blob/master/guia_mutex_cond.pdf)
 
 
 ### Memoria

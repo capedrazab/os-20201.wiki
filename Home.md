@@ -92,7 +92,7 @@ Clase 16-03-2020 [video](https://drive.google.com/file/d/1kYLthVCb3koFZ8pM3liO3b
 
 
 ***
-Clases
+## Clases
 
 clase 18-03-2020 [video](https://drive.google.com/file/d/1qjGPQSVQZccAXTv4EEuGL1u_9OESZCdO/view?usp=sharing) -- [pdf](https://github.com/capedrazab/os-20201/blob/master/OS_18032020.pdf)
 

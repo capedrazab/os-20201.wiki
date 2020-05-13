@@ -41,32 +41,6 @@ Clase 16-03-2020 [video](https://drive.google.com/file/d/1kYLthVCb3koFZ8pM3liO3b
 *  Scheduling
     * Scheduling [pdf](https://github.com/capedrazab/os-20201/blob/master/scheduling.pdf)
 
-clase 18-03-2020 [video](https://drive.google.com/file/d/1qjGPQSVQZccAXTv4EEuGL1u_9OESZCdO/view?usp=sharing) -- [pdf](https://github.com/capedrazab/os-20201/blob/master/OS_18032020.pdf)
-
-clase 25-03-2020 [video](https://drive.google.com/file/d/1UAZfU6kJSrznVdBTc6ZHg3SNz7K768o_/view?usp=sharing)-- [pdf](https://github.com/capedrazab/os-20201/blob/master/OS_25032020.pdf)
-
-clase 30-03-2020 [video](https://github.com/capedrazab/pc-20201/blob/master/PC_31032020.pdf)
-
-clase 25-03-2020 [video](https://drive.google.com/file/d/1UAZfU6kJSrznVdBTc6ZHg3SNz7K768o_/view?usp=sharing)-- 
-
-clase 13-04-2020 pipes [video1](https://drive.google.com/file/d/1fp8UFp5EZ7wnt9P1XrS_AZSef4bQDMdK/view?usp=sharing)
-
-clase 13-04-2020 pipes [video2](https://drive.google.com/open?id=1FdGTCFWpMWGbD853ZKgmSENLjEdPiSIk) - 
-
-clase 20-04-2020 paso de mensajes [video](https://drive.google.com/file/d/1WGgRoQq_NBEY6p8FZ8PZLLnvCmfFBQNj/view?usp=sharing)
-
-clase 22-04-2020 paso de mensajes [video](https://drive.google.com/file/d/12WYm-3z3hOBkLMRKApBYyYm8iaxRVJ_d/view?usp=sharing)
-sockets client [src](https://github.com/capedrazab/os-20201/blob/master/cliente.c)
-server [src](https://github.com/capedrazab/os-20201/blob/master/servidor.c)
-
-clase 27-04-2020 Memoria compartida [video](https://drive.google.com/file/d/1SPxKRedFz4FfS0xQbhQlJ122dZBuIMXC/view?usp=sharing)
-
-Clase 04-05-2020 Exposiciones 1 [video](https://drive.google.com/file/d/1oDlr4CZ0tv94Ha7DYfPwPce-or3PauYF/view?usp=sharing)
-
-Clase 06-05-2020 Exposiciones 2 [video](https://drive.google.com/file/d/1r1Rmc00Rldx9if_j9SeXw3V0jlNC5Mm2/view?usp=sharing)
-
-Mutex [taller](https://github.com/capedrazab/os-20201/blob/master/guia_mutex.pdf)
-Mutex condicional [taller](https://github.com/capedrazab/os-20201/blob/master/guia_mutex_cond.pdf)
 
 
 ### Memoria
@@ -114,3 +88,32 @@ Mutex condicional [taller](https://github.com/capedrazab/os-20201/blob/master/gu
 * Notebook repaso C - pi [ipynb](https://github.com/capedrazab/os-20201/blob/master/c%20review.ipynb) 
 
 * [Curso de comandos en Linux](https://www.codecademy.com/learn/learn-the-command-line)
+
+
+
+***
+Clases
+
+clase 18-03-2020 [video](https://drive.google.com/file/d/1qjGPQSVQZccAXTv4EEuGL1u_9OESZCdO/view?usp=sharing) -- [pdf](https://github.com/capedrazab/os-20201/blob/master/OS_18032020.pdf)
+
+clase 25-03-2020 [video](https://drive.google.com/file/d/1UAZfU6kJSrznVdBTc6ZHg3SNz7K768o_/view?usp=sharing)-- [pdf](https://github.com/capedrazab/os-20201/blob/master/OS_25032020.pdf)
+
+clase 30-03-2020 [video](https://github.com/capedrazab/pc-20201/blob/master/PC_31032020.pdf)
+
+clase 25-03-2020 [video](https://drive.google.com/file/d/1UAZfU6kJSrznVdBTc6ZHg3SNz7K768o_/view?usp=sharing)-- 
+
+clase 13-04-2020 pipes [video1](https://drive.google.com/file/d/1fp8UFp5EZ7wnt9P1XrS_AZSef4bQDMdK/view?usp=sharing)
+
+clase 13-04-2020 pipes [video2](https://drive.google.com/open?id=1FdGTCFWpMWGbD853ZKgmSENLjEdPiSIk) - 
+
+clase 20-04-2020 paso de mensajes [video](https://drive.google.com/file/d/1WGgRoQq_NBEY6p8FZ8PZLLnvCmfFBQNj/view?usp=sharing)
+
+clase 22-04-2020 paso de mensajes [video](https://drive.google.com/file/d/12WYm-3z3hOBkLMRKApBYyYm8iaxRVJ_d/view?usp=sharing)
+sockets client [src](https://github.com/capedrazab/os-20201/blob/master/cliente.c)
+server [src](https://github.com/capedrazab/os-20201/blob/master/servidor.c)
+
+clase 27-04-2020 Memoria compartida [video](https://drive.google.com/file/d/1SPxKRedFz4FfS0xQbhQlJ122dZBuIMXC/view?usp=sharing)
+
+Clase 04-05-2020 Exposiciones 1 [video](https://drive.google.com/file/d/1oDlr4CZ0tv94Ha7DYfPwPce-or3PauYF/view?usp=sharing)
+
+Clase 06-05-2020 Exposiciones 2 [video](https://drive.google.com/file/d/1r1Rmc00Rldx9if_j9SeXw3V0jlNC5Mm2/view?usp=sharing)

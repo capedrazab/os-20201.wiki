@@ -119,3 +119,5 @@ Clase 04-05-2020 Exposiciones 1 [video](https://drive.google.com/file/d/1oDlr4CZ
 Clase 06-05-2020 Exposiciones 2 [video](https://drive.google.com/file/d/1r1Rmc00Rldx9if_j9SeXw3V0jlNC5Mm2/view?usp=sharing)
 
 Clase 13-05-2020 Semáforos [video](https://drive.google.com/file/d/1VMYB9oBGNkRP2pfVg_U3-AmH0R7IyXFY/view?usp=sharing)
+
+Clase 18-05-2020 Scheduling [video](https://drive.google.com/file/d/1mu2kIGu6-pmJiSMVxTtOgGq1dviLC9kE/view?usp=sharing)

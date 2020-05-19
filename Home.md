@@ -76,10 +76,10 @@ Clase 16-03-2020 [video](https://drive.google.com/file/d/1kYLthVCb3koFZ8pM3liO3b
 
 ## Prácticas
 
-* Práctica 1 - Entrega:  [pdf](https://github.com/capedrazab/os-20201/blob/master/practica1.pdf)
+* Práctica 1 - [pdf](https://github.com/capedrazab/os-20201/blob/master/practica1.pdf)
     * [nombres de mascotas](https://github.com/capedrazab/os-20201/blob/master/nombresMascotas.txt)
 
-* Práctica 2 - Entrega:  [pdf](https://github.com/capedrazab/os-20201/blob/master/practica2.pdf) entrega: 1 de Junio 2020
+* Práctica 2 - [pdf](https://github.com/capedrazab/os-20201/blob/master/practica2.pdf) Entrega: 1 de Junio 2020
 
 
 ## Material adcicional

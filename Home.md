@@ -122,4 +122,4 @@ Clase 13-05-2020 Semáforos [video](https://drive.google.com/file/d/1VMYB9oBGNkR
 
 Clase 18-05-2020 Scheduling [video](https://drive.google.com/file/d/1mu2kIGu6-pmJiSMVxTtOgGq1dviLC9kE/view?usp=sharing)
 
-Clase 18-05-2020 Memoria parte 1 [video](https://drive.google.com/file/d/11DPZuaFXhp1KM6huVpiRBT9YcIt8mrH8/view?usp=sharing)
+Clase 20-05-2020 Memoria parte 1 [video](https://drive.google.com/file/d/11DPZuaFXhp1KM6huVpiRBT9YcIt8mrH8/view?usp=sharing)

@@ -32,6 +32,7 @@ Clase 16-03-2020 [video](https://drive.google.com/file/d/1kYLthVCb3koFZ8pM3liO3b
     * Paso de mensajes
 
 *  Hilos - [pdf](https://github.com/capedrazab/os-20201/blob/master/hilos.pdf)
+    [src](https://github.com/capedrazab/os-20201/blob/master/hilosTest.c)
 
 *  Sincronización entre procesos. Transacciones atómicas
     * Taller de concurrencia - semáforos [pdf](https://github.com/capedrazab/os-20201/blob/master/taller-concurrencia.pdf)

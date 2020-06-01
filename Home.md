@@ -127,4 +127,6 @@ Clase 18-05-2020 Scheduling [video](https://drive.google.com/file/d/1mu2kIGu6-pm
 
 Clase 20-05-2020 Memoria parte 1 [video](https://drive.google.com/file/d/11DPZuaFXhp1KM6huVpiRBT9YcIt8mrH8/view?usp=sharing)
 
-Clase 27-05-2020 Memoria parte 2 [video](https://drive.google.com/file/d/1F28kLUiu9Wmy6mbnfijQrIHN6BFzuAqq)/view?usp=sharing
+Clase 27-05-2020 Memoria parte 2 [video](https://drive.google.com/file/d/1F28kLUiu9Wmy6mbnfijQrIHN6BFzuAqq/view?usp=sharing)
+
+Clase 01-06-2020 Memoria parte 3 [video](https://drive.google.com/file/d/1s66ppM8zVkXs_CE7OyAu-UPXZ7WKB0kl/view?usp=sharing)
